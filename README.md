@@ -1,7 +1,7 @@
 # 🌊 LLM Water Footprint Analysis  
 ### *A Data Analysis & Machine Learning Project*
 
----
+----
 
 ## 📌 Overview
 Large Language Models (LLMs) require huge amounts of computing power, which leads to high **water consumption** in data centers due to cooling.  
